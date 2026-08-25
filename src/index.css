@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .font-serif {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+  .font-sans {
+    font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+  }
+  .bg-gold-gradient {
+    background: linear-gradient(135deg, #F5D061 0%, #D4AF37 50%, #AA7C11 100%);
+  }
+  .text-gold-gradient {
+    background: linear-gradient(135deg, #FFF1B5 0%, #D4AF37 50%, #9A7410 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .glass-card {
+    background: #1C1C1C;
+    border: 1px solid rgba(212, 175, 55, 0.25);
+  }
+  .glass-card-hover {
+    transition: all 0.3s ease;
+  }
+  .glass-card-hover:hover {
+    border-color: rgba(212, 175, 55, 0.6);
+    transform: translateY(-2px);
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #111111;
+}
+::-webkit-scrollbar-thumb {
+  background: #2a2a2a;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D4AF37;
+}

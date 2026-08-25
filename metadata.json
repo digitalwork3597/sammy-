@@ -1,0 +1,6 @@
+{
+  "name": "TURADO",
+  "description": "Timeless Luxury. Perfect Precision. High-end luxury watch showcase, bespoke collections, and interactive luxury experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
